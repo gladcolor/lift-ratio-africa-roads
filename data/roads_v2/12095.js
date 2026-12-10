@@ -1,0 +1,3 @@
+/* Roads: (c) OpenStreetMap contributors, ODbL 1.0. Outline: OECD/SWAC Africapolis 2020. */
+window.FRRT_ROADS = window.FRRT_ROADS || {};
+window.FRRT_ROADS["a12095"] = {"v":2,"city":"12095","o":[-1326176,3746601],"box":{"s":-13.2684,"n":-13.25502,"w":37.46339,"e":37.46882},"outline":[[-528,-119,217,-5,230,46,517,29,102,73,-11,75,-214,-14,-189,33,-172,-44,-82,42,-248,27,-146,-155,-4,-107]],"clipped":false,"area_km2":0.23,"ways":[{"k":"secondary","d":[-643,-29,202,-5,274,34,558,12,220,39]}],"source":"OpenStreetMap (Geofabrik extract of 21 November 2026); outline: OECD/SWAC Africapolis 2020","license":"(c) OpenStreetMap contributors, ODbL 1.0"};
